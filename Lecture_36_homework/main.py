@@ -47,6 +47,7 @@ with Session() as session:
     book_3 = Book(title="1984", author="George Orwell", published_year=1949)
     book_4 = Book(title="Pride and Prejudice", author="Jane Austen", published_year=1813)
     book_5 = Book(title="The Catcher in the Rye", author="J.D. Salinger", published_year=1951)
+    
     session.add_all([book_1, book_2, book_3, book_4, book_5])
     session.commit()
     print("New book added successfully.")
